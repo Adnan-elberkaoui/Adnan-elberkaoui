@@ -7,7 +7,7 @@
 
 ## 💻 Tech Stack
 
-**Languages:** C, Shell
+**Languages:** C, Shell, Python
 **Tools:** Git, GitHub, Linux, WSL
 
 ## 🐍 GitHub Activity
